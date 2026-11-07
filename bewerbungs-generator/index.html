@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bewerbungs-Generator</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body data-page="dashboard">
+<header class="topbar">
+    <div class="brand"><span class="brand-mark">BG</span> Bewerbungs-Generator</div>
+    <nav class="nav">
+        <a href="index.html" class="active">Dashboard</a>
+        <a href="lebenslauf.html">Lebenslauf</a>
+        <a href="anschreiben.html">Anschreiben</a>
+    </nav>
+</header>
+
+<main class="dash">
+    <section class="hero">
+        <h1>Deine Bewerbung, an einem Ort</h1>
+        <p>Lebenslauf und Anschreiben zusammen im Blick &ndash; mit A4-Vorschau, echtem PDF-Export und Datenaustausch, damit du nie wieder alles neu eintippen musst.</p>
+        <div class="hero-actions">
+            <a class="btn primary" href="lebenslauf.html">Lebenslauf starten</a>
+            <a class="btn" href="anschreiben.html">Anschreiben starten</a>
+            <button class="btn primary" id="combinedBtn">Komplette Bewerbung als PDF</button>
+        </div>
+    </section>
+
+    <div class="dash-grid" id="dashGrid"></div>
+
+    <section class="panel">
+        <div class="panel-head"><h2>Daten verwalten</h2></div>
+        <p class="panel-hint">Exportiere deine Daten als Datei und importiere sie jederzeit wieder &ndash; auf diesem Ger&auml;t oder einem anderen. Die Daten werden au&szlig;erdem automatisch im Browser gespeichert.</p>
+        <div class="footer-actions">
+            <button class="btn primary" id="jsonExportBtn">Alle Daten exportieren (JSON)</button>
+            <button class="btn" id="jsonImportBtn">Daten importieren (JSON)</button>
+            <button class="btn" id="xmlExportBtn">Lebenslauf als XML exportieren</button>
+            <button class="btn" id="xmlImportBtn">XML importieren (V7-kompatibel)</button>
+            <button class="btn" id="demoBtn">Beispieldaten laden</button>
+            <button class="btn danger" id="resetBtn">Alles zur&uuml;cksetzen</button>
+        </div>
+    </section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="js/core.js"></script>
+<script src="js/resume.js"></script>
+<script src="js/letter.js"></script>
+</body>
+</html>

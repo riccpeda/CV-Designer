@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Anschreiben &ndash; Bewerbungs-Generator</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body data-page="letter">
+<header class="topbar">
+    <div class="brand"><span class="brand-mark">BG</span> Bewerbungs-Generator</div>
+    <nav class="nav">
+        <a href="index.html">Dashboard</a>
+        <a href="lebenslauf.html">Lebenslauf</a>
+        <a href="anschreiben.html" class="active">Anschreiben</a>
+    </nav>
+</header>
+
+<main class="app">
+    <div class="editor" id="editor"></div>
+    <div class="preview-pane" id="previewPane">
+        <div class="toolbar">
+            <span class="page-pill" id="pagePill">1 Seite</span>
+            <button class="btn" id="printBtn">Drucken</button>
+            <button class="btn primary" id="pdfBtn">Als PDF exportieren</button>
+            <button class="btn primary" id="combinedBtn">Komplette Bewerbung (PDF)</button>
+        </div>
+        <div class="pages-stack" id="pagesStack"></div>
+    </div>
+</main>
+
+<input type="file" id="xmlInput" accept=".xml,text/xml" style="display:none;">
+<input type="file" id="jsonInput" accept=".json,application/json" style="display:none;">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script src="js/core.js"></script>
+<script src="js/resume.js"></script>
+<script src="js/letter.js"></script>
+</body>
+</html>
